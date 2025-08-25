@@ -24,3 +24,4 @@
 - text-[#F7F7F7]
 - text-[#FA5959]
 - cursor-pointer duration-300 ease-in-out transition-colors
+- gap-y-12 md:gap-y-[4.5rem]
