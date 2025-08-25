@@ -1,4 +1,5 @@
 import BookmarkManger from "../components/BookmarkManger";
+import Features from "../components/Features";
 import Header from "../components/Header";
 
 export default function Home() {
@@ -6,6 +7,7 @@ export default function Home() {
     <main className="">
       <Header />
       <BookmarkManger />
+      <Features />
     </main>
   );
 }
