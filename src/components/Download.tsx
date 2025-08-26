@@ -29,7 +29,7 @@ const extensionBox = [
 
 const Download = () => {
   return (
-    <section className="min-h-screen py-12">
+    <section className="py-12">
       <Wrapper className="flex flex-col items-center justify-center gap-12 md:gap-16 lg:gap-12">
         <div className="flex max-w-[311px] flex-col items-center justify-center gap-y-4 text-center md:max-w-[540px]">
           <h1 className="text-3xl leading-[135%] font-medium tracking-[0px] text-[#242A45] md:text-[2rem] md:leading-[125%] md:tracking-[-0.1px]">
